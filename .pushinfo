@@ -1,0 +1,8 @@
+{
+  "name": "FydneLegacy-Multipurpose",
+  "original_name": "oldfydnebot-2020",
+  "type": "multipurpose",
+  "stack": "Discord.js 12, Express, MongoDB, Dashboard",
+  "year": "2020",
+  "description": "Легендарный многофункциональный бот с веб-панелью управления"
+}
